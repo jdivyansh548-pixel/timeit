@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timeit Study Coach</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Good evening,</p>
+          <h1>Stay focused, Ari.</h1>
+        </div>
+        <div class="badge glow">Level 4</div>
+      </header>
+
+      <section class="dashboard card">
+        <div class="dashboard-main">
+          <div>
+            <p class="eyebrow">Today</p>
+            <h2>Study dashboard</h2>
+            <p class="muted">Keep your momentum and finish what matters most.</p>
+          </div>
+          <button class="primary">Start Study Session</button>
+        </div>
+        <div class="dashboard-stats">
+          <div class="stat">
+            <p class="label">Study streak</p>
+            <h3>7 days</h3>
+            <p class="hint">+2 days this week</p>
+          </div>
+          <div class="stat">
+            <p class="label">Total time</p>
+            <h3>2h 25m</h3>
+            <p class="hint">Today</p>
+          </div>
+          <div class="stat">
+            <p class="label">Daily progress</p>
+            <div class="progress">
+              <div class="progress-bar" style="width: 68%"></div>
+            </div>
+            <p class="hint">68% complete</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card tasks">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">Task planner</p>
+              <h2>Smart to-do</h2>
+            </div>
+            <button class="ghost">+ Add task</button>
+          </div>
+          <div class="task-list">
+            <article class="task">
+              <div>
+                <h3>Physics · Motion</h3>
+                <p class="muted">Chapter 3 · Vectors · 45 min</p>
+              </div>
+              <span class="status in-progress">In progress</span>
+            </article>
+            <article class="task">
+              <div>
+                <h3>Biology · Genetics</h3>
+                <p class="muted">Chapter 5 · Punnett squares · 30 min</p>
+              </div>
+              <span class="status pending">Pending</span>
+            </article>
+            <article class="task done">
+              <div>
+                <h3>Math · Calculus</h3>
+                <p class="muted">Chapter 2 · Derivatives · 50 min</p>
+              </div>
+              <span class="status completed">Completed</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="card session">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">Focus session</p>
+              <h2>Interactive study</h2>
+            </div>
+            <div class="session-timer">18:42</div>
+          </div>
+          <div class="session-body">
+            <div class="ring">
+              <div class="ring-inner">
+                <p class="eyebrow">Current topic</p>
+                <h3>Physics · Vectors</h3>
+                <p class="muted">Stay steady for 25 minutes</p>
+              </div>
+            </div>
+            <div class="prompts">
+              <p class="prompt">“Still focused?”</p>
+              <p class="prompt">“Recall last formula.”</p>
+              <p class="prompt">“Solve one extra question.”</p>
+            </div>
+          </div>
+          <button class="secondary">Complete session</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card progress">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">Progress</p>
+              <h2>Weekly snapshot</h2>
+            </div>
+            <span class="badge">+120 XP</span>
+          </div>
+          <div class="chart">
+            <div class="bar" style="height: 35%"></div>
+            <div class="bar" style="height: 55%"></div>
+            <div class="bar" style="height: 70%"></div>
+            <div class="bar" style="height: 40%"></div>
+            <div class="bar" style="height: 85%"></div>
+            <div class="bar" style="height: 65%"></div>
+            <div class="bar" style="height: 50%"></div>
+          </div>
+          <div class="summary">
+            <div>
+              <p class="label">Subjects</p>
+              <h3>4</h3>
+              <p class="hint">Physics, Math, Bio, Chem</p>
+            </div>
+            <div>
+              <p class="label">Tasks done</p>
+              <h3>12</h3>
+              <p class="hint">This week</p>
+            </div>
+            <div>
+              <p class="label">Daily time</p>
+              <h3>2h 10m</h3>
+              <p class="hint">Average</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card motivation">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">Motivation</p>
+              <h2>Momentum meter</h2>
+            </div>
+            <span class="badge glow">Streak 7</span>
+          </div>
+          <div class="motivation-body">
+            <div class="xp">
+              <h3>2,480 XP</h3>
+              <p class="muted">Level up at 3,000 XP</p>
+              <div class="progress">
+                <div class="progress-bar" style="width: 82%"></div>
+              </div>
+            </div>
+            <div class="motivations">
+              <div>
+                <p class="label">Focus score</p>
+                <h3>92%</h3>
+                <p class="hint">Last 5 sessions</p>
+              </div>
+              <div>
+                <p class="label">Consistency</p>
+                <h3>+18%</h3>
+                <p class="hint">Monthly growth</p>
+              </div>
+            </div>
+            <button class="ghost">Plan next week</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
